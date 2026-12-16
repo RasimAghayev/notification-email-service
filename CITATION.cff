@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "notification-email-service"
+abstract: "Production-ready multi-stack email notification service template. Supports Go, Java, Python, Node.js, Rust with SendGrid, Mailgun, Postmark, SES, SMTP, templates, tracking, suppressions, SPF/DKIM/DMARC, CAN-SPAM/GDPR compliance, Docker, Kubernetes, Helm, CI/CD."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/notification-email-service"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
